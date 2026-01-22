@@ -1,0 +1,31 @@
+# =========================
+# Garmin Connect IQ
+# =========================
+
+# Build output
+bin/
+gen/
+internal-mir/
+
+# MIR files
+*.mir
+
+# =========================
+# OS / Editor
+# =========================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# =========================
+# Logs / temp
+# =========================
+*.log
+*.tmp
